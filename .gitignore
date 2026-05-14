@@ -1,0 +1,12 @@
+.zig-cache/
+zig-out/
+counter/counter
+Test.class
+test-c
+test-co3
+test-rs
+test-rso3
+test-zig
+test.cmi
+test.cmo
+
